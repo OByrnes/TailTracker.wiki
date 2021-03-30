@@ -1,5 +1,7 @@
 [Database Schema](https://dbdiagram.io/d/60621262ecb54e10c33dcf0f)
 
+[[https://github.com/OByrnes/TailTracker/blob/main/Images/TailTrack.png|alt=databaseSchema]]
+
 
 Table users{
   id  int [pk, increment]
