@@ -30,12 +30,13 @@
 	* As a Dog owner I want to be able to add information about my dog so that I can show off their personality 
 ## Dogexercise 
 ### Questions: 
- * How are Dog exercise reccommended amounts generated? 
- 
-	 * Dog exercise requirements are averaged from the size of the dog and what the breed is reccommended.You add an activity by clicking the add activity button on the nav bar. 
+ * How are Dog exercise recommended amounts generated? 
+ ![breedgroupchart](https://fairmountpetservice.com/Blog/wp-content/uploads/2019/01/Dog-Group-Exercise-Needs.jpg)
+	 * Dog exercise requirements are averaged from the size of the dog and what the breed is recommended. Breeds are assigned a point value (0-20). This is calculated by the recomended amount of daily exercise for that breed-group. You add an activity by clicking the add activity button on the nav bar. 
  * How do you add an activity? 
  
-	 * If it is a strenuous activity ie (bike ride) it would be weighted higher than a leisurely walk 
+	 * If it is a strenuous activity ie (bike ride) it would be weighted higher than a leisurely walk. Exertion times time divided by 6 is the points for that day a 1 hour bike ride(exertion:2) would be worth 20 points which is the goal for a very active dog. 
+
 ### Acceptance Criteria: 
 * Given that I am a Logged in user I want to interact with DogExercise 
 	* As a User I want to be able to See how much exercise my dog has gotten over the week so that I can So that I can give them a little walk if needed or skip a hike if they've had too much 
